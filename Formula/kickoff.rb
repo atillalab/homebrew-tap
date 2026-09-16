@@ -1,8 +1,8 @@
 class Kickoff < Formula
   desc "Football fixtures from multiple sources, queryable through a CLI and AI agents"
   homepage "https://github.com/atillalab/kickoff"
-  url "https://github.com/atillalab/kickoff/archive/refs/tags/v0.4.0.tar.gz"
-  sha256 "e4743b4b8160f8d56fb436bf8894328f546ddced1e95843669a2038ac65ab5e1"
+  url "https://github.com/atillalab/kickoff/archive/refs/tags/v0.4.1.tar.gz"
+  sha256 "5c9fc128fda6c06e7debc323d1cbb0f1ffc11a1d58a9271feb114c4bf373fe4f"
   license "MIT"
 
   depends_on "go" => :build
